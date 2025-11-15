@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAIS - First Aid Information Storage</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>FAIS</h1>
+            <p>คลังข้อมูลการปฐมพยาบาลเบื้องต้น คู่มือยามฉุกเฉิน</p>
+            <p>**ข้อมูลการปฐมพยาบาลในที่นี้เป็นแค่ขั้นตอนเบื้องต้นเท่านั้น**</p>
+        </header>
+
+        <div class="search-container">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="ค้นหาโดยการพิมพ์ชื่ออาการ เช่น cpr">
+                <button class="btn btn-primary" onclick="searchArticles()">ค้นหา</button>
+            </div>
+            <button class="btn btn-secondary" onclick="showAllArticles()">แสดงบทความทั้งหมด</button>
+        </div>
+
+        <div id="articlesContainer" class="articles-grid"></div>
+    </div>
+
+    <div id="articleModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div id="articleContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
